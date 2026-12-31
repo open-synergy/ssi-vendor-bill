@@ -74,6 +74,7 @@ odoo.define("ssi_vendor_bill_claude_code.vendor_bill_claude_code_job_tour", func
                 content: "Click the AI Import button",
                 trigger:
                     ".o_statusbar_buttons button[name='action_open_vendor_bill_claude_code_wizard']:enabled",
+                extra_trigger: ".o_form_view",
             },
             {
                 content: "The AI Import wizard is open",
@@ -157,6 +158,7 @@ odoo.define("ssi_vendor_bill_claude_code.vendor_bill_claude_code_job_tour", func
             {
                 content: "Click the Retry button",
                 trigger: ".o_statusbar_buttons button[name='action_retry']:enabled",
+                extra_trigger: ".o_form_view",
             },
 
             // Post-Condition — Status changes to Queued

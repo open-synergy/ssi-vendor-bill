@@ -1,6 +1,6 @@
 # Retry Vendor Bill AI Import Job
 
-> **Module:** ssi_vendor_bill_claude_code\
+> **Module:** `ssi_vendor_bill_claude_code`\
 > **Model:** `vendor.bill.claude.code.job`\
 > **Menu:** Financial Accounting > Configuration > Account > Vendor Bill AI Import Jobs\
 > **Actor:** any internal user\
