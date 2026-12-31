@@ -1,6 +1,6 @@
 # Auto Transition to Unpaid — Vendor Bill
 
-> **Module:** ssi_vendor_bill\
+> **Module:** `ssi_vendor_bill`\
 > **Model:** `vendor_bill`\
 > **Menu:** Financial Accounting > Account Payable > Vendor Bill\
 > **Actor:** system (`base.automation`), when the payable move line becomes unreconciled\

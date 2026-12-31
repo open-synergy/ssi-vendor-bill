@@ -57,8 +57,6 @@
             <xpath expr="//group[@name='header_center']" position="inside">
                 <field name="currency_id" />
                 <field name="pricelist_id" />
-                <field name="journal_id" />
-                <field name="payable_account_id" />
                 <field name="analytic_account_id" />
             </xpath>
             <xpath expr="//page[1]" position="before">
@@ -140,6 +138,8 @@
                 <page name="accounting" string="Accounting">
                     <group name="accounting_1" colspan="4" col="2">
                         <group name="accounting_1_1" colspan="1" col="2">
+                            <field name="journal_id" />
+                            <field name="payable_account_id" />
                             <field name="move_id" />
                             <field name="payable_move_line_id" />
                             <field name="realized" />

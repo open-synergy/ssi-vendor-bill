@@ -9,7 +9,8 @@ from openupgradelib import openupgrade
 _logger = logging.getLogger(__name__)
 
 
-def migrate(cr, version):
+@openupgrade.migrate()
+def migrate(env, version):
     """Pre-migration for ssi_vendor_bill 14.0.2.0.0.
 
     Up to 14.0.1.x, ``vendor_bill`` was a dedicated model bolted onto the
@@ -54,7 +55,12 @@ def migrate(cr, version):
     Idempotent: every statement is a plain DELETE guarded by a WHERE
     clause, so re-running this script on a database where the cleanup
     already happened is a no-op.
+
+    :param env: the migration environment
+    :param version: the version being migrated from (unused)
+    :return: nothing; deletes stale ``ir_*`` metadata rows
     """
+    cr = env.cr
     _logger.info("14.0.2.0.0 (ssi_vendor_bill) pre-migrate: start")
 
     # 1. Drop ir.model.data entries pointing at the old model's borrowed

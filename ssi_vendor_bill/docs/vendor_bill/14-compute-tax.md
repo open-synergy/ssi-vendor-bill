@@ -1,6 +1,6 @@
 # Compute Tax — Vendor Bill
 
-> **Module:** ssi_vendor_bill\
+> **Module:** `ssi_vendor_bill`\
 > **Model:** `vendor_bill`\
 > **Menu:** Financial Accounting > Account Payable > Vendor Bill\
 > **Actor:** user in group `Vendor Bill / User`\
