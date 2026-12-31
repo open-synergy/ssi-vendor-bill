@@ -55,7 +55,7 @@
                     <page string="Claude Code Settings" name="claude_code_settings">
                         <group>
                             <field name="base_url" />
-                            <field name="bearer_token" widget="password" />
+                            <field name="bearer_token" password="True" />
                             <field name="model" />
                             <field name="timeout_seconds" />
                             <field name="verify_ssl" />
