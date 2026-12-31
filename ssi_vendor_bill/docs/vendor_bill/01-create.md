@@ -1,6 +1,6 @@
 # Create Vendor Bill
 
-> **Module:** ssi_vendor_bill\
+> **Module:** `ssi_vendor_bill`\
 > **Model:** `vendor_bill`\
 > **Menu:** Financial Accounting > Account Payable > Vendor Bill\
 > **Actor:** user in group `Vendor Bill / User`\
@@ -26,8 +26,10 @@
      **Type**.
    - **Pricelist**: Automatically limited to the pricelists allowed by the selected
      **Type**.
-   - **Journal**: Automatically filled from **Type**. Change if needed.
-   - **Payable Account**: Automatically filled from **Type**. Change if needed.
+   - **Journal**: Automatically filled from **Type**. Change if needed. Found on the
+     **Accounting** tab.
+   - **Payable Account**: Automatically filled from **Type**. Change if needed. Found on
+     the **Accounting** tab.
 4. Optionally fill in the other fields available in Draft status:
    - **Vendor Document Number**: Reference number of the original document issued by the
      vendor (e.g. their own invoice number).
